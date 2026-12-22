@@ -57,6 +57,13 @@ describe('range (SPEC.md §7.3)', () => {
     ]);
   });
 
+  it('wraps through 0 when reversed and start < end (the back seam of the spec example)', () => {
+    const pts = range(flat, 0, 0.75, true);
+    expect(pts[0]).toEqual([0, 0]);
+    expect(pts.at(-1)).toEqual([0, 100]);
+    expect(pts).toHaveLength(2);
+  });
+
   it('interpolates inside a segment', () => {
     expect(range(flat, 0.125, 0.125)).toEqual([
       [50, 0],

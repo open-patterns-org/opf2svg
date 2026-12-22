@@ -91,6 +91,12 @@ function slice(flat: FlatContour, from: number, to: number): Pt[] {
  * end < start; with `reversed` it runs against the contour direction.
  */
 export function range(flat: FlatContour, start: number, end: number, reversed = false): Pt[] {
+  const pts = rangeWithRepeats(flat, start, end, reversed);
+  // Joining two slices repeats the point at the seam of the contour.
+  return pts.filter((p, i) => i === 0 || i === pts.length - 1 || p[0] !== pts[i - 1][0] || p[1] !== pts[i - 1][1]);
+}
+
+function rangeWithRepeats(flat: FlatContour, start: number, end: number, reversed: boolean): Pt[] {
   const total = length(flat);
   const s = start * total;
   const e = end * total;

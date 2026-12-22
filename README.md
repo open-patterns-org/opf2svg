@@ -19,8 +19,11 @@ It reads OPF 0.5.0 and 0.4.0 documents. The output is plain SVG 1.1 with optiona
 ## Command line
 
 ```bash
-npx @open-patterns/opf2svg pattern.opf.json -o pattern.svg
+npm install && npm run build
+node dist/cli.js pattern.opf.json -o pattern.svg
 ```
+
+Once the package is published, `npx @open-patterns/opf2svg pattern.opf.json -o pattern.svg` will do the same.
 
 | Option | |
 | --- | --- |
@@ -53,6 +56,8 @@ const svg = generateSVG(doc, { sizes: ['M'], layers: { labels: false } });
 | `background` | none | Background colour |
 
 The package also exports TypeScript types for OPF documents (`OpfDocument`, `Piece`, `Seam`, …).
+
+Labels show classification values as they are written; opf2svg does not interpret the [OPF Garment Taxonomy](https://open-patterns.org/taxonomy/), so new taxonomy versions and `x-` extensions display without changes.
 
 opf2svg does not validate documents. Check them with the [OPF checker](https://github.com/open-patterns-org/open-pattern-format) first; references that do not resolve are skipped.
 
