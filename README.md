@@ -132,6 +132,6 @@ The test fixtures are synthetic or come from the OPF specification. [`scripts/ma
 
 ## License
 
-[Apache 2.0](LICENSE). Copyright Kristian Sons, PixaScale GmbH.
+[Apache 2.0](LICENSE). Copyright PixaScale GmbH.
 
 opf2svg is part of [Open Patterns](https://open-patterns.org/), with the [specification](https://github.com/open-patterns-org/open-pattern-format) and [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf).
