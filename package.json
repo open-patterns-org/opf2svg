@@ -47,9 +47,11 @@
   "devDependencies": {
     "@types/node": "^25.0.3",
     "@xmldom/xmldom": "^0.9.12",
-    "ajv": "^8.17.1",
     "prettier": "^3.7.4",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "@open-patterns/opf": "^0.5.0"
   }
 }

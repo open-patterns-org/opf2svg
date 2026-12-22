@@ -55,21 +55,21 @@ const svg = generateSVG(doc, { sizes: ['M'], layers: { labels: false } });
 | `title` | style name | Title of the drawing |
 | `background` | none | Background colour |
 
-The package also exports TypeScript types for OPF documents (`OpfDocument`, `Piece`, `Seam`, …).
+The package also re-exports the OPF types it uses (`OpfDocument`, `Piece`, `Seam`, …) from [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf).
 
 Labels show classification values as they are written; opf2svg does not interpret the [OPF Garment Taxonomy](https://open-patterns.org/taxonomy/), so new taxonomy versions and `x-` extensions display without changes.
 
-opf2svg does not validate documents. Check them with the [OPF checker](https://github.com/open-patterns-org/open-pattern-format) first; references that do not resolve are skipped.
+opf2svg does not validate documents; references that do not resolve are skipped. To check a document first, use `validate` from [`@open-patterns/opf/validate`](https://www.npmjs.com/package/@open-patterns/opf).
 
 ## Development
 
 ```bash
 npm install
-npm test          # validates the fixtures against the OPF schema, then runs the tests
+npm test          # validates the fixtures with @open-patterns/opf, then runs the tests
 npm run build
 ```
 
-Test fixtures are synthetic or come from the OPF specification. The OPF schema in `test/fixtures` is a copy of [opf-0.5.0.json](https://open-patterns.org/schema/opf-0.5.0.json).
+Test fixtures are synthetic or come from the OPF specification.
 
 ## License
 
