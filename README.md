@@ -61,6 +61,10 @@ Labels show classification values as they are written; opf2svg does not interpre
 
 opf2svg does not validate documents; references that do not resolve are skipped. To check a document first, use `validate` from [`@open-patterns/opf/validate`](https://www.npmjs.com/package/@open-patterns/opf).
 
+## Versions
+
+The major and minor version follow the OPF version opf2svg renders: 0.5.x renders OPF 0.5.0 and reads 0.4.0 documents. The patch number belongs to the package.
+
 ## Development
 
 ```bash
