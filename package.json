@@ -1,7 +1,7 @@
 {
   "name": "@open-patterns/opf2svg",
-  "version": "1.0.0",
-  "description": "SVG generation from Open Pattern Format data",
+  "version": "2.0.0",
+  "description": "Render Open Pattern Format (OPF) documents as SVG: pieces in every size, seams, topstitches, notches and piece labels",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -11,27 +11,45 @@
       "import": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "bin": {
+    "opf2svg": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run check-fixtures && vitest run",
+    "check-fixtures": "node scripts/check-fixtures.mjs",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"scripts/**/*.mjs\"",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "keywords": [
-    "SVG",
-    "Pattern",
-    "Apparel",
-    "Visualization"
+    "opf",
+    "open-pattern-format",
+    "sewing-pattern",
+    "garment",
+    "pattern-making",
+    "svg"
   ],
   "author": "Kristian Sons",
-  "license": "ISC",
-  "dependencies": {
-    "d3": "^7.9.0",
-    "pretty-data": "^0.40.0"
+  "license": "Apache-2.0",
+  "homepage": "https://open-patterns.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-patterns-org/opf2svg.git"
   },
-  "peerDependencies": {
-    "@open-patterns/astm-parser": "^1.0.0"
-  },
+  "bugs": "https://github.com/open-patterns-org/opf2svg/issues",
   "devDependencies": {
-    "@types/d3": "^7.4.3",
-    "@open-patterns/astm-parser": "*"
+    "@types/node": "^25.0.3",
+    "@xmldom/xmldom": "^0.9.12",
+    "ajv": "^8.17.1",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
   }
 }

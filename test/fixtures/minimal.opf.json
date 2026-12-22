@@ -1,0 +1,134 @@
+{
+  "version": "0.5.0",
+  "asset": {
+    "authoringTool": "Hand-written",
+    "authoringToolVersion": "",
+    "authoringVendor": "",
+    "creationDate": "",
+    "creationTime": "",
+    "unit": "mm"
+  },
+  "style": { "name": "OPF-EXAMPLE-01", "baseSize": "S" },
+  "sizes": ["S", "M"],
+  "taxonomy": "0.1.0",
+  "garments": [
+    {
+      "id": "top",
+      "name": "Sleeveless top",
+      "classification": {
+        "category": "top",
+        "attributes": { "fit": "regular", "sleeveConstruction": "sleeveless", "opening": "pullover" },
+        "source": "authored"
+      }
+    }
+  ],
+  "pieces": [
+    {
+      "id": "front",
+      "name": "FRONT",
+      "garment": "top",
+      "classification": {
+        "group": "body",
+        "role": "panel",
+        "attributes": { "position": "front", "side": "center", "region": "torso", "layer": "shell" },
+        "source": "authored"
+      },
+      "sizes": {
+        "S": {
+          "vertices": [0, 0, 400, 0, 400, 300, 400, 600, 0, 600, 200, 50, 200, 550],
+          "boundary": { "start": 0, "closed": true, "segments": [{ "type": "lines", "to": [1, 2, 3, 4] }] },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": { "start": 5, "closed": false, "segments": [{ "type": "lines", "to": [6] }] },
+          "turnPoints": [0, 1, 3, 4],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [{ "vertex": 2, "type": "v-slit" }],
+          "annotations": [{ "text": "FRONT", "position": { "x": 200, "y": 300 }, "height": 20 }]
+        },
+        "M": {
+          "vertices": [0, 0, 420, 0, 420, 315, 420, 630, 0, 630, 210, 52.5, 210, 577.5],
+          "boundary": { "start": 0, "closed": true, "segments": [{ "type": "lines", "to": [1, 2, 3, 4] }] },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": { "start": 5, "closed": false, "segments": [{ "type": "lines", "to": [6] }] },
+          "turnPoints": [0, 1, 3, 4],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [{ "vertex": 2, "type": "v-slit" }],
+          "annotations": [{ "text": "FRONT", "position": { "x": 210, "y": 315 }, "height": 20 }]
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "BACK",
+      "garment": "top",
+      "classification": {
+        "group": "body",
+        "role": "panel",
+        "attributes": { "position": "back" },
+        "source": "inferred",
+        "confidence": 0.9
+      },
+      "sizes": {
+        "S": {
+          "vertices": [500, 0, 900, 0, 900, 600, 500, 600, 500, 300, 700, 50, 700, 550],
+          "boundary": { "start": 0, "closed": true, "segments": [{ "type": "lines", "to": [1, 2, 3, 4] }] },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": { "start": 5, "closed": false, "segments": [{ "type": "lines", "to": [6] }] },
+          "turnPoints": [0, 1, 2, 3],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [{ "vertex": 4, "type": "v-slit" }],
+          "annotations": [{ "text": "BACK", "position": { "x": 700, "y": 300 }, "height": 20 }]
+        },
+        "M": {
+          "vertices": [525, 0, 945, 0, 945, 630, 525, 630, 525, 315, 735, 52.5, 735, 577.5],
+          "boundary": { "start": 0, "closed": true, "segments": [{ "type": "lines", "to": [1, 2, 3, 4] }] },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": { "start": 5, "closed": false, "segments": [{ "type": "lines", "to": [6] }] },
+          "turnPoints": [0, 1, 2, 3],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [{ "vertex": 4, "type": "v-slit" }],
+          "annotations": [{ "text": "BACK", "position": { "x": 735, "y": 315 }, "height": 20 }]
+        }
+      }
+    }
+  ],
+  "sewing": [
+    {
+      "name": "Side seam",
+      "first": { "piece": "front", "contour": { "property": "boundary" }, "start": 0.2, "end": 0.5 },
+      "second": { "piece": "back", "contour": { "property": "boundary" }, "start": 0, "end": 0.7, "reversed": true }
+    }
+  ],
+  "topstitching": [
+    {
+      "name": "Hem stitch",
+      "target": { "piece": "front", "contour": { "property": "boundary" }, "start": 0, "end": 0.2 },
+      "offset": 10,
+      "style": "single"
+    }
+  ],
+  "topstitchStyles": [{ "id": "single", "name": "Single needle" }]
+}

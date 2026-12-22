@@ -53,7 +53,7 @@ export class BBox {
     points[3] = new Point(this.max.x, this.max.y);
 
     const result = new BBox();
-    points.forEach(p => {
+    points.forEach((p) => {
       p.transform(mat);
       result.addToBox(p);
     });
