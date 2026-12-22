@@ -123,8 +123,7 @@ opf2svg reads OPF 0.5.0 and 0.4.0 documents. Its major and minor version follow 
 
 ```bash
 npm install
-npm test          # validates the fixtures with @open-patterns/opf, then runs the tests
-npm run build
+npm test          # builds, validates the fixtures with @open-patterns/opf, then runs the tests
 npm run docs      # regenerates the T-shirt fixture and the pictures in docs/
 ```
 
@@ -134,4 +133,4 @@ The test fixtures are synthetic or come from the OPF specification. [`scripts/ma
 
 [Apache 2.0](LICENSE). Copyright PixaScale GmbH.
 
-opf2svg is part of [Open Patterns](https://open-patterns.org/), with the [specification](https://github.com/open-patterns-org/open-pattern-format), [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf) and [dxf2opf](https://github.com/open-patterns-org/dxf2opf).
+opf2svg is part of [Open Patterns](https://open-patterns.org/), with the [specification](https://github.com/open-patterns-org/open-pattern-format), [`@open-patterns/opf`](https://www.npmjs.com/package/@open-patterns/opf), [dxf2opf](https://github.com/open-patterns-org/dxf2opf) and [opf2dxf](https://github.com/open-patterns-org/opf2dxf).

@@ -2,7 +2,7 @@
 /**
  * opf2svg: render an OPF document as SVG.
  *
- *   opf2svg pattern.opf.json [-o pattern.svg] [--size M] [--base] [--no-labels] [--compact]
+ *   opf2svg pattern.opf.json [-o pattern.svg] [--size M] [--base] [--hide labels] [--compact]
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
@@ -20,19 +20,29 @@ Options:
   -h, --help            Show this help
 `;
 
+class UsageError extends Error {}
+
+function readArguments() {
+  try {
+    return parseArgs({
+      allowPositionals: true,
+      options: {
+        output: { type: 'string', short: 'o' },
+        size: { type: 'string', short: 's', multiple: true },
+        base: { type: 'boolean', short: 'b' },
+        hide: { type: 'string' },
+        compact: { type: 'boolean' },
+        background: { type: 'string' },
+        help: { type: 'boolean', short: 'h' },
+      },
+    });
+  } catch (error) {
+    throw new UsageError((error as Error).message);
+  }
+}
+
 function main(): number {
-  const { values, positionals } = parseArgs({
-    allowPositionals: true,
-    options: {
-      output: { type: 'string', short: 'o' },
-      size: { type: 'string', short: 's', multiple: true },
-      base: { type: 'boolean', short: 'b' },
-      hide: { type: 'string' },
-      compact: { type: 'boolean' },
-      background: { type: 'string' },
-      help: { type: 'boolean', short: 'h' },
-    },
-  });
+  const { values, positionals } = readArguments();
   if (values.help || positionals.length !== 1) {
     (values.help ? process.stdout : process.stderr).write(usage);
     return values.help ? 0 : 2;
@@ -67,5 +77,6 @@ try {
   process.exitCode = main();
 } catch (error) {
   process.stderr.write(`error: ${(error as Error).message}\n`);
-  process.exitCode = 1;
+  if (error instanceof UsageError) process.stderr.write(`\n${usage}`);
+  process.exitCode = error instanceof UsageError ? 2 : 1;
 }

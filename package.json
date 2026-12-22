@@ -23,10 +23,10 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
-    "test": "npm run check-fixtures && vitest run",
+    "test": "npm run build && npm run check-fixtures && vitest run",
     "check-fixtures": "node scripts/check-fixtures.mjs",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"scripts/**/*.mjs\"",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run typecheck && npm test",
     "docs": "npm run build && node scripts/make-tee.mjs && node dist/cli.js test/fixtures/tee.opf.json --base --hide turnPoints,curvePoints --background white -o docs/tee.svg && node dist/cli.js test/fixtures/tee.opf.json --hide seams,topstitching,notches,turnPoints,curvePoints --background white -o docs/tee-sizes.svg"
   },
   "keywords": [

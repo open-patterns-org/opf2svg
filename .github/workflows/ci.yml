@@ -20,5 +20,4 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
-      - run: npm run build
       - run: node dist/cli.js test/fixtures/minimal.opf.json -o minimal.svg
