@@ -162,9 +162,24 @@ export function offsetLeft(pts: Pt[], distance: number): Pt[] {
  * contour runs.
  */
 export function topstitchLine(flat: FlatContour, start: number, end: number, offset: number): Pt[] {
-  const pts = range(flat, start, end);
+  const pts = trimSlivers(range(flat, start, end), length(flat) * SLIVER);
   const sign = flat.closed && !isCounterClockwise(flat) ? -1 : 1;
   return offsetLeft(pts, sign * offset);
+}
+
+/**
+ * Range ends are rounded in practice, so a range meant to end at a corner can run a hair past it.
+ * Offset, that sliver turns the corner and draws a full-width leg, so end segments shorter than
+ * this fraction of the contour are dropped.
+ */
+const SLIVER = 1e-3;
+
+function trimSlivers(pts: Pt[], tolerance: number): Pt[] {
+  const seg = (a: Pt, b: Pt) => Math.hypot(b[0] - a[0], b[1] - a[1]);
+  let p = pts;
+  if (p.length > 2 && seg(p[0], p[1]) < tolerance) p = p.slice(1);
+  if (p.length > 2 && seg(p[p.length - 2], p[p.length - 1]) < tolerance) p = p.slice(0, -1);
+  return p;
 }
 
 export function resolveContour(snapshot: SizeSnapshot, ref: ContourRef): Contour | undefined {

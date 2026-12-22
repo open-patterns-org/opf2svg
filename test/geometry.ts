@@ -90,6 +90,13 @@ describe('topstitchLine (SPEC.md §8.1)', () => {
     pts.forEach((p) => expect(p[1]).toBeCloseTo(-10));
   });
 
+  it('ignores a range that runs a hair past the corner (rounded ends)', () => {
+    // 0.25001 ends 0.04 into the right edge; offset, that would draw a 10-unit leg up the side.
+    const pts = topstitchLine(square(SQUARE_CCW), 0.99999, 0.25001, 10);
+    pts.forEach((p) => expect(p[1]).toBeCloseTo(10));
+    expect(pts).toHaveLength(2);
+  });
+
   it('puts a positive offset left of an open contour', () => {
     const flat = flatten(contour(0, [1]), [0, 0, 100, 0]);
     topstitchLine(flat, 0, 1, 10).forEach((p) => expect(p[1]).toBeCloseTo(10));

@@ -359,8 +359,6 @@ function renderPiece(w: Writer, ctx: Ctx, piece: Piece, sizes: string[], seams: 
     const [x, y] = centroid(outline.pts.slice(0, -1));
     const xs = outline.pts.map((p) => p[0]);
     const ys = outline.pts.map((p) => p[1]);
-    const extent = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
-    const fontSize = round(Math.min(Math.max(extent * 0.08, 4 * ctx.unitScale), 15 * ctx.unitScale));
     // The piece name is already on the piece when an annotation shows it.
     const lines = labelLines(piece, !annotated);
     const italic = c?.source === 'inferred' ? ' font-style="italic"' : '';
@@ -368,9 +366,18 @@ function renderPiece(w: Writer, ctx: Ctx, piece: Piece, sizes: string[], seams: 
       w.close('</g>');
       return;
     }
+    // As large as fits the piece's bounding box, between 4 and 15 mm.
+    const width = Math.max(...xs) - Math.min(...xs);
+    const height = Math.max(...ys) - Math.min(...ys);
+    const chars = Math.max(...lines.map((l) => l.length));
+    const rows = lines.length + (annotated ? 1 : 0);
+    const fit = Math.min((width * 0.8) / (chars * 0.6), (height * 0.8) / (rows * 1.3));
+    const fontSize = round(Math.min(Math.max(fit, 4 * ctx.unitScale), 15 * ctx.unitScale));
+    // A halo in the fill colour keeps lines that cross the label from running through the text.
+    const halo = ctx.opts.baseSizeFill === 'none' ? '#fff' : ctx.opts.baseSizeFill;
     layerOpen(w, ctx, `${piece.name} label`, 'labels');
     w.open(
-      `<text class="label" x="${round(x)}" y="${round(-y)}" font-family="sans-serif" font-size="${fontSize}" text-anchor="middle" fill="#1a1f2b">`,
+      `<text class="label" x="${round(x)}" y="${round(-y)}" font-family="sans-serif" font-size="${fontSize}" text-anchor="middle" fill="#1a1f2b" stroke="${halo}" stroke-width="${round(fontSize * 0.3)}" stroke-linejoin="round" paint-order="stroke">`,
     );
     // Below the annotated name, or centred when the label carries the name itself.
     const firstDy = annotated ? fontSize * 1.6 : -((lines.length - 1) * fontSize * 0.6);

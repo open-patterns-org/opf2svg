@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1140mm" height="1088mm" viewBox="-270 -678 1140 1088" data-opf-version="0.5.0">
+  <title>Crew-neck T-shirt</title>
+  <defs><marker id="opf-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1f2b"/></marker></defs>
+  <rect x="-270" y="-678" width="1140" height="1088" fill="white"/>
+  <g id="piece-front" inkscape:label="FRONT" inkscape:groupmode="layer" data-piece="front" data-garment="tee" data-group="body" data-role="panel" data-source="authored">
+    <title>FRONT — body / panel</title>
+    <g inkscape:label="FRONT outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="front-M" class="outline size-M" d="M -260 0 L 260 0 L 255 -440 C 220 -452 198 -560 195 -640 L 85 -668 C 78 -615 42 -578 0 -575 C -42 -578 -78 -615 -85 -668 L -195 -640 C -198 -560 -220 -452 -255 -440 L -260 0 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-M" d="M 0 -60 L 0 -520" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-M" d="M 255 -440 L 250 -439.87" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -255 -440 L -250 -439.87" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 195 -640 L 193.18 -635.34" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -195 -640 L -193.18 -635.34" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT seams" inkscape:groupmode="layer" data-layer="seams">
+      <path class="seam size-M" d="M 260 -0.01 L 255 -440 L 254.93 -440.04" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Side seam, left</title></path>
+      <path class="seam size-M" d="M -254.94 -440.03 L -255 -440 L -260 0" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Side seam, right</title></path>
+      <path class="seam size-M" d="M 194.92 -640.02 L 85 -668 L 84.99 -667.97" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Shoulder seam, left</title></path>
+      <path class="seam size-M" d="M -85 -667.98 L -85 -668 L -194.93 -640.02" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Shoulder seam, right</title></path>
+      <path class="seam size-M" d="M 254.93 -440.04 L 248.59 -443.34 L 242.5 -448.76 L 236.72 -456.06 L 231.28 -465.06 L 226.18 -475.59 L 221.43 -487.46 L 217.03 -500.49 L 213 -514.5 L 209.35 -529.31 L 206.07 -544.73 L 203.2 -560.58 L 200.72 -576.69 L 198.65 -592.86 L 197 -608.93 L 195.78 -624.7 L 195 -640 L 194.92 -640.02" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left armhole, front</title></path>
+      <path class="seam size-M" d="M -194.93 -640.02 L -195 -640 L -195.78 -624.7 L -197 -608.93 L -198.65 -592.86 L -200.72 -576.69 L -203.2 -560.58 L -206.07 -544.73 L -209.35 -529.31 L -213 -514.5 L -217.03 -500.49 L -221.43 -487.46 L -226.18 -475.59 L -231.28 -465.06 L -236.72 -456.06 L -242.5 -448.76 L -248.59 -443.34 L -254.94 -440.03" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right armhole, front</title></path>
+      <path class="seam size-M" d="M 84.99 -667.97 L 83.35 -658.25 L 81.06 -648.91 L 78.16 -639.99 L 74.67 -631.53 L 70.64 -623.55 L 66.1 -616.07 L 61.09 -609.13 L 55.63 -602.75 L 49.75 -596.95 L 43.51 -591.77 L 36.92 -587.22 L 30.02 -583.34 L 22.84 -580.15 L 15.42 -577.68 L 7.8 -575.96 L 0 -575 L -7.8 -575.96 L -15.42 -577.68 L -22.84 -580.15 L -30.02 -583.34 L -36.92 -587.22 L -43.51 -591.77 L -49.75 -596.95 L -55.62 -602.75 L -61.09 -609.13 L -66.1 -616.07 L -70.64 -623.55 L -74.67 -631.53 L -78.16 -639.99 L -81.06 -648.91 L -83.35 -658.25 L -85 -667.98" fill="none" stroke="#c4532a" stroke-width="2.5" stroke-dasharray="3 3" data-source="inferred" data-confidence="0.81" vector-effect="non-scaling-stroke"><title>Neckband, front</title></path>
+    </g>
+    <g inkscape:label="FRONT topstitching" inkscape:groupmode="layer" data-layer="topstitching">
+      <path class="topstitch size-M" d="M -260 -20 L 260 -20" fill="none" stroke="#1f7a8c" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"><title>Front, hem</title></path>
+    </g>
+    <g inkscape:label="FRONT label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="-301.88" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="-9" font-weight="600">FRONT</tspan>
+        <tspan x="0" dy="18" fill="#555">body / panel</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-back" inkscape:label="BACK" inkscape:groupmode="layer" data-piece="back" data-garment="tee" data-group="body" data-role="panel" data-source="authored">
+    <title>BACK — body / panel</title>
+    <g inkscape:label="BACK outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="back-M" class="outline size-M" d="M 340 0 L 860 0 L 855 -440 C 826 -457 805 -565 795 -640 L 685 -668 C 680 -655 645 -648 600 -648 C 555 -648 520 -655 515 -668 L 405 -640 C 395 -565 374 -457 345 -440 L 340 0 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-M" d="M 600 -60 L 600 -560" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-M" d="M 855 -440 L 850 -439.88" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 345 -440 L 350 -439.88" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 795 -640 L 793.23 -635.32" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 405 -640 L 406.77 -635.32" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK seams" inkscape:groupmode="layer" data-layer="seams">
+      <path class="seam size-M" d="M 340 0 L 345 -439.99" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Side seam, left</title></path>
+      <path class="seam size-M" d="M 854.92 -440.06 L 855 -440 L 860 0 L 859.9 0" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Side seam, right</title></path>
+      <path class="seam size-M" d="M 404.99 -639.94 L 405 -640 L 515 -668 L 515 -667.99" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Shoulder seam, left</title></path>
+      <path class="seam size-M" d="M 685.09 -667.98 L 794.94 -640.02" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Shoulder seam, right</title></path>
+      <path class="seam size-M" d="M 404.99 -639.94 L 403 -625.58 L 400.74 -610.57 L 398.23 -595.15 L 395.48 -579.5 L 392.49 -563.8 L 389.27 -548.24 L 385.81 -533 L 382.13 -518.25 L 378.22 -504.18 L 374.09 -490.98 L 369.75 -478.81 L 365.2 -467.87 L 360.45 -458.34 L 355.49 -450.4 L 350.34 -444.22 L 345 -440 L 345 -439.99" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left armhole, back</title></path>
+      <path class="seam size-M" d="M 854.92 -440.06 L 849.66 -444.22 L 844.51 -450.4 L 839.55 -458.34 L 834.8 -467.87 L 830.25 -478.81 L 825.91 -490.98 L 821.78 -504.18 L 817.88 -518.25 L 814.19 -533 L 810.73 -548.24 L 807.51 -563.8 L 804.52 -579.5 L 801.77 -595.15 L 799.26 -610.57 L 797 -625.58 L 795 -640 L 794.94 -640.02" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right armhole, back</title></path>
+      <path class="seam size-M" d="M 685.09 -667.98 L 685 -668 L 683.72 -665.63 L 681.76 -663.41 L 679.16 -661.33 L 675.94 -659.39 L 672.13 -657.6 L 667.77 -655.96 L 662.89 -654.47 L 657.5 -653.12 L 651.65 -651.94 L 645.35 -650.9 L 638.65 -650.02 L 631.56 -649.3 L 624.13 -648.73 L 616.37 -648.33 L 608.32 -648.08 L 600 -648 L 591.68 -648.08 L 583.63 -648.33 L 575.87 -648.73 L 568.44 -649.3 L 561.35 -650.02 L 554.65 -650.9 L 548.35 -651.94 L 542.5 -653.12 L 537.11 -654.47 L 532.23 -655.96 L 527.87 -657.6 L 524.06 -659.39 L 520.84 -661.33 L 518.24 -663.41 L 516.28 -665.63 L 515 -667.99" fill="none" stroke="#c4532a" stroke-width="2.5" stroke-dasharray="3 3" data-source="inferred" data-confidence="0.81" vector-effect="non-scaling-stroke"><title>Neckband, back</title></path>
+    </g>
+    <g inkscape:label="BACK topstitching" inkscape:groupmode="layer" data-layer="topstitching">
+      <path class="topstitch size-M" d="M 340 -20 L 859.9 -20" fill="none" stroke="#1f7a8c" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"><title>Back, hem</title></path>
+    </g>
+    <g inkscape:label="BACK label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="-312.17" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="-9" font-weight="600">BACK</tspan>
+        <tspan x="600" dy="18" fill="#555">body / panel</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-sleeveL" inkscape:label="LEFT SLEEVE" inkscape:groupmode="layer" data-piece="sleeveL" data-garment="tee" data-group="sleeve" data-role="sleeve" data-source="inferred" data-confidence="0.94">
+    <title>LEFT SLEEVE — sleeve / sleeve (inferred, 94 %)</title>
+    <g inkscape:label="LEFT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="sleeveL-M" class="outline size-M" d="M -160 300 L 160 300 L 190 215 C 140 200 105 95 0 88 C -105 95 -140 200 -190 215 L -160 300 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-M" d="M 0 275 L 0 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-M" d="M 0 88 L 0 93" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 190 215 L 185.13 213.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -190 215 L -185.13 213.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE seams" inkscape:groupmode="layer" data-layer="seams">
+      <path class="seam size-M" d="M 189.99 215.04 L 190 215 L 180.78 211.18 L 171.79 205.52 L 162.9 198.31 L 153.98 189.81 L 144.93 180.31 L 135.6 170.07 L 125.87 159.38 L 115.63 148.5 L 104.74 137.72 L 93.08 127.3 L 80.52 117.54 L 66.95 108.69 L 52.24 101.03 L 36.26 94.85 L 18.89 90.42 L 0 88 L -0.03 88" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left armhole, front</title></path>
+      <path class="seam size-M" d="M -0.03 88 L -18.89 90.42 L -36.26 94.85 L -52.24 101.03 L -66.95 108.69 L -80.52 117.54 L -93.08 127.3 L -104.74 137.72 L -115.62 148.5 L -125.87 159.38 L -135.6 170.07 L -144.93 180.31 L -153.98 189.81 L -162.9 198.31 L -171.79 205.52 L -180.78 211.18 L -190 215" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left armhole, back</title></path>
+      <path class="seam size-M" d="M 159.96 300 L 160 300 L 189.99 215.04" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left underarm seam</title></path>
+      <path class="seam size-M" d="M -160 300 L -190 215 L -190 215" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Left underarm seam</title></path>
+    </g>
+    <g inkscape:label="LEFT SLEEVE topstitching" inkscape:groupmode="layer" data-layer="topstitching">
+      <path class="topstitch size-M" d="M -160 280 L 159.96 280" fill="none" stroke="#1f7a8c" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"><title>Left sleeve, hem</title></path>
+    </g>
+    <g inkscape:label="LEFT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="211.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="-9" font-weight="600">LEFT SLEEVE</tspan>
+        <tspan x="0" dy="18" font-style="italic" fill="#555">sleeve / sleeve (inferred, 94 %)</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-sleeveR" inkscape:label="RIGHT SLEEVE" inkscape:groupmode="layer" data-piece="sleeveR" data-garment="tee" data-group="sleeve" data-role="sleeve" data-source="inferred" data-confidence="0.91">
+    <title>RIGHT SLEEVE — sleeve / sleeve (inferred, 91 %)</title>
+    <g inkscape:label="RIGHT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="sleeveR-M" class="outline size-M" d="M 440 300 L 760 300 L 790 215 C 740 200 705 95 600 88 C 495 95 460 200 410 215 L 440 300 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-M" d="M 600 275 L 600 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-M" d="M 600 88 L 600 93" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 790 215 L 785.13 213.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 410 215 L 414.87 213.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE seams" inkscape:groupmode="layer" data-layer="seams">
+      <path class="seam size-M" d="M 599.97 88 L 581.11 90.42 L 563.74 94.85 L 547.76 101.03 L 533.05 108.69 L 519.48 117.54 L 506.92 127.3 L 495.26 137.72 L 484.38 148.5 L 474.13 159.38 L 464.4 170.07 L 455.07 180.31 L 446.02 189.81 L 437.1 198.31 L 428.21 205.52 L 419.22 211.18 L 410 215" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right armhole, front</title></path>
+      <path class="seam size-M" d="M 789.99 215.04 L 790 215 L 780.78 211.18 L 771.79 205.52 L 762.9 198.31 L 753.98 189.81 L 744.93 180.31 L 735.6 170.07 L 725.87 159.38 L 715.63 148.5 L 704.74 137.72 L 693.08 127.3 L 680.52 117.54 L 666.95 108.69 L 652.24 101.03 L 636.26 94.85 L 618.89 90.42 L 600 88 L 599.97 88" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right armhole, back</title></path>
+      <path class="seam size-M" d="M 759.96 300 L 760 300 L 789.99 215.04" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right underarm seam</title></path>
+      <path class="seam size-M" d="M 440 300 L 410 215 L 410 215" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Right underarm seam</title></path>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE topstitching" inkscape:groupmode="layer" data-layer="topstitching">
+      <path class="topstitch size-M" d="M 440 280 L 759.96 280" fill="none" stroke="#1f7a8c" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"><title>Right sleeve, hem</title></path>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="211.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="-9" font-weight="600">RIGHT SLEEVE</tspan>
+        <tspan x="600" dy="18" font-style="italic" fill="#555">sleeve / sleeve (inferred, 91 %)</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-neckband" inkscape:label="NECKBAND" inkscape:groupmode="layer" data-piece="neckband" data-garment="tee" data-group="band" data-role="neckband" data-source="authored">
+    <title>NECKBAND — band / neckband</title>
+    <g inkscape:label="NECKBAND outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="neckband-M" class="outline size-M" d="M 95 400 L 505 400 L 505 355 L 95 355 L 95 400 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-M" d="M 140 378 L 460 378" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND seams" inkscape:groupmode="layer" data-layer="seams">
+      <path class="seam size-M" d="M 95 400 L 341.79 400" fill="none" stroke="#c4532a" stroke-width="2.5" stroke-dasharray="3 3" data-source="inferred" data-confidence="0.81" vector-effect="non-scaling-stroke"><title>Neckband, front</title></path>
+      <path class="seam size-M" d="M 341.79 400 L 504.96 400" fill="none" stroke="#c4532a" stroke-width="2.5" stroke-dasharray="3 3" data-source="inferred" data-confidence="0.81" vector-effect="non-scaling-stroke"><title>Neckband, back</title></path>
+      <path class="seam size-M" d="M 504.96 400 L 505 400 L 505 355" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Neckband ends</title></path>
+      <path class="seam size-M" d="M 95 400 L 95 355 L 95.04 355" fill="none" stroke="#c4532a" stroke-width="2.5" data-source="authored" vector-effect="non-scaling-stroke"><title>Neckband ends</title></path>
+    </g>
+    <g inkscape:label="NECKBAND topstitching" inkscape:groupmode="layer" data-layer="topstitching">
+      <path class="topstitch size-M" d="M 95 394 L 504.96 394" fill="none" stroke="#1f7a8c" stroke-dasharray="2 2" vector-effect="non-scaling-stroke"><title>Neckband edge</title></path>
+    </g>
+    <g inkscape:label="NECKBAND label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="300" y="377.5" font-family="sans-serif" font-size="13.85" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.15" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="300" dy="-8.31" font-weight="600">NECKBAND</tspan>
+        <tspan x="300" dy="16.62" fill="#555">band / neckband</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

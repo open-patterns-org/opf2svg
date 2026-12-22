@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1166mm" height="1121.4mm" viewBox="-283 -711.4 1166 1121.4" data-opf-version="0.5.0">
+  <title>Crew-neck T-shirt</title>
+  <defs><marker id="opf-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1f2b"/></marker></defs>
+  <rect x="-283" y="-711.4" width="1166" height="1121.4" fill="white"/>
+  <g id="piece-front" inkscape:label="FRONT" inkscape:groupmode="layer" data-piece="front" data-garment="tee" data-group="body" data-role="panel" data-source="authored">
+    <title>FRONT — body / panel</title>
+    <g inkscape:label="FRONT outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="front-M" class="outline size-M" d="M -260 0 L 260 0 L 255 -440 C 220 -452 198 -560 195 -640 L 85 -668 C 78 -615 42 -578 0 -575 C -42 -578 -78 -615 -85 -668 L -195 -640 C -198 -560 -220 -452 -255 -440 L -260 0 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="front-S" class="outline size-S" d="M -247 0 L 247 0 L 242.25 -418 C 209 -429.4 188.1 -532 185.25 -608 L 80.75 -634.6 C 74.1 -584.25 39.9 -549.1 0 -546.25 C -39.9 -549.1 -74.1 -584.25 -80.75 -634.6 L -185.25 -608 C -188.1 -532 -209 -429.4 -242.25 -418 L -247 0 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="front-L" class="outline size-L" d="M -273 0 L 273 0 L 267.75 -462 C 231 -474.6 207.9 -588 204.75 -672 L 89.25 -701.4 C 81.9 -645.75 44.1 -606.9 0 -603.75 C -44.1 -606.9 -81.9 -645.75 -89.25 -701.4 L -204.75 -672 C -207.9 -588 -231 -474.6 -267.75 -462 L -273 0 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 0 -57 L 0 -494" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 0 -60 L 0 -520" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 0 -63 L 0 -546" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="-301.88" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="-9" font-weight="600">FRONT</tspan>
+        <tspan x="0" dy="18" fill="#555">body / panel</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-back" inkscape:label="BACK" inkscape:groupmode="layer" data-piece="back" data-garment="tee" data-group="body" data-role="panel" data-source="authored">
+    <title>BACK — body / panel</title>
+    <g inkscape:label="BACK outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="back-M" class="outline size-M" d="M 340 0 L 860 0 L 855 -440 C 826 -457 805 -565 795 -640 L 685 -668 C 680 -655 645 -648 600 -648 C 555 -648 520 -655 515 -668 L 405 -640 C 395 -565 374 -457 345 -440 L 340 0 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="back-S" class="outline size-S" d="M 353 0 L 847 0 L 842.25 -418 C 814.7 -434.15 794.75 -536.75 785.25 -608 L 680.75 -634.6 C 676 -622.25 642.75 -615.6 600 -615.6 C 557.25 -615.6 524 -622.25 519.25 -634.6 L 414.75 -608 C 405.25 -536.75 385.3 -434.15 357.75 -418 L 353 0 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="back-L" class="outline size-L" d="M 327 0 L 873 0 L 867.75 -462 C 837.3 -479.85 815.25 -593.25 804.75 -672 L 689.25 -701.4 C 684 -687.75 647.25 -680.4 600 -680.4 C 552.75 -680.4 516 -687.75 510.75 -701.4 L 395.25 -672 C 384.75 -593.25 362.7 -479.85 332.25 -462 L 327 0 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 600 -57 L 600 -532" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 600 -60 L 600 -560" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 600 -63 L 600 -588" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="-312.17" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="-9" font-weight="600">BACK</tspan>
+        <tspan x="600" dy="18" fill="#555">body / panel</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-sleeveL" inkscape:label="LEFT SLEEVE" inkscape:groupmode="layer" data-piece="sleeveL" data-garment="tee" data-group="sleeve" data-role="sleeve" data-source="inferred" data-confidence="0.94">
+    <title>LEFT SLEEVE — sleeve / sleeve (inferred, 94 %)</title>
+    <g inkscape:label="LEFT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="sleeveL-M" class="outline size-M" d="M -160 300 L 160 300 L 190 215 C 140 200 105 95 0 88 C -105 95 -140 200 -190 215 L -160 300 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="sleeveL-S" class="outline size-S" d="M -152 300 L 152 300 L 180.5 219.25 C 133 205 99.75 105.25 0 98.6 C -99.75 105.25 -133 205 -180.5 219.25 L -152 300 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="sleeveL-L" class="outline size-L" d="M -168 300 L 168 300 L 199.5 210.75 C 147 195 110.25 84.75 0 77.4 C -110.25 84.75 -147 195 -199.5 210.75 L -168 300 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 0 276.25 L 0 129" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 0 275 L 0 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 0 273.75 L 0 111" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="211.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="-9" font-weight="600">LEFT SLEEVE</tspan>
+        <tspan x="0" dy="18" font-style="italic" fill="#555">sleeve / sleeve (inferred, 94 %)</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-sleeveR" inkscape:label="RIGHT SLEEVE" inkscape:groupmode="layer" data-piece="sleeveR" data-garment="tee" data-group="sleeve" data-role="sleeve" data-source="inferred" data-confidence="0.91">
+    <title>RIGHT SLEEVE — sleeve / sleeve (inferred, 91 %)</title>
+    <g inkscape:label="RIGHT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="sleeveR-M" class="outline size-M" d="M 440 300 L 760 300 L 790 215 C 740 200 705 95 600 88 C 495 95 460 200 410 215 L 440 300 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="sleeveR-S" class="outline size-S" d="M 448 300 L 752 300 L 780.5 219.25 C 733 205 699.75 105.25 600 98.6 C 500.25 105.25 467 205 419.5 219.25 L 448 300 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="sleeveR-L" class="outline size-L" d="M 432 300 L 768 300 L 799.5 210.75 C 747 195 710.25 84.75 600 77.4 C 489.75 84.75 453 195 400.5 210.75 L 432 300 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 600 276.25 L 600 129" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 600 275 L 600 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 600 273.75 L 600 111" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="211.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="-9" font-weight="600">RIGHT SLEEVE</tspan>
+        <tspan x="600" dy="18" font-style="italic" fill="#555">sleeve / sleeve (inferred, 91 %)</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-neckband" inkscape:label="NECKBAND" inkscape:groupmode="layer" data-piece="neckband" data-garment="tee" data-group="band" data-role="neckband" data-source="authored">
+    <title>NECKBAND — band / neckband</title>
+    <g inkscape:label="NECKBAND outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="neckband-M" class="outline size-M" d="M 95 400 L 505 400 L 505 355 L 95 355 L 95 400 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="neckband-S" class="outline size-S" d="M 105.25 400 L 494.75 400 L 494.75 357.25 L 105.25 357.25 L 105.25 400 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="neckband-L" class="outline size-L" d="M 84.75 400 L 515.25 400 L 515.25 352.75 L 84.75 352.75 L 84.75 400 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 148 379.1 L 452 379.1" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 140 378 L 460 378" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 132 376.9 L 468 376.9" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="300" y="377.5" font-family="sans-serif" font-size="13.85" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.15" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="300" dy="-8.31" font-weight="600">NECKBAND</tspan>
+        <tspan x="300" dy="16.62" fill="#555">band / neckband</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

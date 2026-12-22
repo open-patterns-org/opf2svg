@@ -223,3 +223,26 @@ describe('background', () => {
     expect(generateSVG(minimal, { background: 'white' })).toContain('fill="white"');
   });
 });
+
+describe('a whole garment (tee.opf.json)', () => {
+  const tee = JSON.parse(readFileSync(new URL('./fixtures/tee.opf.json', import.meta.url), 'utf8')) as OpfDocument;
+  const svg = generateSVG(tee);
+
+  it('draws both sides of every seam in every size', () => {
+    expect(all(svg, 'seam')).toHaveLength(tee.sewing!.length * 2 * tee.sizes.length);
+  });
+
+  it('draws inferred seams dashed and authored seams solid', () => {
+    const seams = all(svg, 'seam');
+    const dashed = seams.filter((s) => s.getAttribute('stroke-dasharray'));
+    expect(dashed.every((s) => s.getAttribute('data-source') === 'inferred')).toBe(true);
+    expect(dashed).toHaveLength(2 * 2 * tee.sizes.length);
+  });
+
+  it('sizes the label of a long, narrow piece to fit it, not to its narrow side', () => {
+    const label = all(svg, 'label').find((l) => l.textContent?.includes('NECKBAND'))!;
+    const size = Number(label.getAttribute('font-size'));
+    expect(size).toBeGreaterThan(8);
+    expect(size).toBeLessThanOrEqual(15);
+  });
+});
