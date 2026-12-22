@@ -1,6 +1,6 @@
 {
   "name": "@open-patterns/opf2svg",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Render Open Pattern Format (OPF) documents as SVG: pieces in every size, seams, topstitches, notches and piece labels",
   "type": "module",
   "main": "dist/index.js",
